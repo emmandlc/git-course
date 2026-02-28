@@ -1,1 +1,2 @@
-print("hello")
+def greet(name):
+    return f"Hello!"
